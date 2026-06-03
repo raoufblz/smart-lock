@@ -1,5 +1,14 @@
 # Smart Door Lock – Fully Non-Blocking State Machine
 
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Proteus-Simulation-0078D7?style=flat-square" alt="Proteus">
+  <img src="https://img.shields.io/badge/Arduino-UNO-00979D?style=flat-square&logo=arduino" alt="Arduino UNO">
+  <img src="https://img.shields.io/badge/C%2B%2B-11-00599C?style=flat-square&logo=c%2B%2B" alt="C++">
+</div>
+
+---
+
 > A safety-critical smart lock system with a non-blocking architecture on resource-constrained hardware. Designed for Arduino UNO, validated in Proteus simulation.
 
 
